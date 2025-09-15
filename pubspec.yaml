@@ -1,0 +1,32 @@
+name: pert
+description: "Aplikasi pengingat minum obat untuk orang tua dengan sistem tracking stok otomatis"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  flutter_local_notifications: ^17.2.2
+  workmanager: ^0.6.0
+  image_picker: ^1.0.4
+  path_provider: ^2.1.1
+  intl: ^0.20.2
+  path: ^1.8.3
+  timezone: ^0.9.2
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
